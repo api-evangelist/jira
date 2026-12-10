@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-APIs for Atlassian Jira project management and issue tracking platform.
+Jira is a project‑management platform that enables teams to plan work, track progress, and collaborate across functions such as engineering, marketing, design, and IT. It provides flexible workflows, AI‑enhanced tools like Rovo agents, and integrates with other Atlassian products to support agile, program, and service‑management use cases for enterprises and other organizations.
 
 **Areas:** Agile · Issue Tracking · ITSM · Project Management · Service Management · Jira
 
@@ -72,27 +72,17 @@ APIs for Atlassian Jira project management and issue tracking platform.
 
 Everything profiled for Jira is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/jira/](https://apis.io/providers/jira/)** — or go straight to one of the APIs or properties below.
 
-### APIs (132)
+### APIs (130)
 
 - [Jira Cloud Platform REST API v2](https://apis.io/apis/jira/jira-cloud-platform-rest-api-v2/) — Version 2 of the Jira Cloud platform REST API, offering the same operations as v3 but without Atlassian Document Format support.
 - [Jira Service Management Operations REST API](https://apis.io/apis/jira/jira-service-management-operations-rest-api/) — Operations APIs for Jira Service Management covering schedules, on-call rotations, alerts, escalations, and incident management.
 - [Jira Align REST API](https://apis.io/apis/jira/jira-align-rest-api/) — REST API for Jira Align enterprise agile planning platform, providing access to portfolios, epics, features, and program management data.
 - [Jira Customer Service Management REST API](https://apis.io/apis/jira/jira-customer-service-management-rest-api/) — REST API for Atlassian Customer Service Management providing access to customers, organizations, products, and entitlements data.
-- [Jira Issue Comments API](https://apis.io/apis/jira/jira-issue-comments-api/) — Manage comments on issues.
-- [Jira Issue Priorities API](https://apis.io/apis/jira/jira-issue-priorities-api/) — Retrieve issue priority levels.
-- [Jira Issue Search API](https://apis.io/apis/jira/jira-issue-search-api/) — Search for issues using JQL (Jira Query Language).
 - [Jira Issue Statuses API](https://apis.io/apis/jira/jira-issue-statuses-api/) — Retrieve issue statuses.
 - [Jira Issue Transitions API](https://apis.io/apis/jira/jira-issue-transitions-api/) — Retrieve and perform workflow transitions on issues.
-- [Jira Issue Types API](https://apis.io/apis/jira/jira-issue-types-api/) — Retrieve and manage issue types for projects.
-- [Jira Issues API](https://apis.io/apis/jira/jira-issues-api/) — Create, read, update, delete, and transition Jira issues.
-- [Jira Projects API](https://apis.io/apis/jira/jira-projects-api/) — Manage Jira projects including metadata, roles, and components.
 - [Atlassian Remote MCP Server](https://apis.io/apis/jira/atlassian-jira-remote-mcp-server/) — Atlassian's official hosted Model Context Protocol server. An OAuth 2.1 protected endpoint that exposes Jira, Jira Service Management, Confluence,…
-- [Atlassian Jira Issue Comments API](https://apis.io/apis/jira/atlassian-jira-issue-comments-api/) — Manage comments on issues.
-- [Atlassian Jira Issue Search API](https://apis.io/apis/jira/atlassian-jira-issue-search-api/) — Search issues using JQL.
 - [Atlassian Jira Issue Transitions API](https://apis.io/apis/jira/atlassian-jira-issue-transitions-api/) — List and perform workflow transitions.
 - [Atlassian Jira Issue Worklogs API](https://apis.io/apis/jira/atlassian-jira-issue-worklogs-api/) — Manage worklogs on issues.
-- [Atlassian Jira Issues API](https://apis.io/apis/jira/atlassian-jira-issues-api/) — Create, read, update and delete Jira issues.
-- [Atlassian Jira Projects API](https://apis.io/apis/jira/atlassian-jira-projects-api/) — Manage Jira projects.
 - [Atlassian Jira Users API](https://apis.io/apis/jira/atlassian-jira-users-api/) — Read user information.
 - [Jira Announcement banner API](https://apis.io/apis/jira/jira-announcement-banner-api/) — This resource represents an announcement banner. Use it to retrieve and update banner configuration.
 - [Jira App data policies API](https://apis.io/apis/jira/jira-app-data-policies-api/) — This resource represents app access rule data policies.
@@ -179,7 +169,6 @@ Everything profiled for Jira is published on APIs.io rather than in this reposit
 - [Jira Project versions API](https://apis.io/apis/jira/jira-project-versions-api/) — This resource represents project versions. Use it to get, get lists of, create, update, move, merge, and delete project versions. This resource also…
 - [Jira Remote Links API](https://apis.io/apis/jira/jira-remote-links-api/) — APIs related to integrating remote link data with Jira Software. These APIs are available to Atlassian Connect apps. To use these APIs you must have the…
 - [Jira Request API](https://apis.io/apis/jira/jira-request-api/) — The Request API from Jira — 18 operation(s) for request.
-- [Jira Rest API](https://apis.io/apis/jira/jira-rest-api/) — The Rest API from Jira — 4 operation(s) for rest.
 - [Jira Screen schemes API](https://apis.io/apis/jira/jira-screen-schemes-api/) — This resource represents screen schemes in classic projects. Use it to get, create, update, and delete screen schemes.
 - [Jira Screen tab fields API](https://apis.io/apis/jira/jira-screen-tab-fields-api/) — This resource represents the screen tab fields used to record issue details. Use it to get, add, move, and remove fields from screen tabs.
 - [Jira Screen tabs API](https://apis.io/apis/jira/jira-screen-tabs-api/) — This resource represents the screen tabs used to record issue details. Use it to get, create, update, move, and delete screen tabs.
@@ -204,8 +193,17 @@ Everything profiled for Jira is published on APIs.io rather than in this reposit
 - [Jira Workflow statuses API](https://apis.io/apis/jira/jira-workflow-statuses-api/) — This resource represents issue workflow statuses. Use it to obtain a list of all statuses associated with workflows and the details of a status.
 - [Jira Workflow transition rules API](https://apis.io/apis/jira/jira-workflow-transition-rules-api/) — This resource represents workflow transition rules. Workflow transition rules define a Connect or a Forge app routine, such as a [workflow post…
 - [Jira Workflows API](https://apis.io/apis/jira/jira-workflows-api/) — This resource represents workflows. Use it to: * Get workflows * Create workflows * Update workflows * Delete inactive workflows * Get workflow capabilities
-- [Jira Knowledge Base API](https://apis.io/apis/jira/jira-knowledge-base-api/) — The Knowledge Base API from Jira — 1 operation(s) for knowledge base.
-- [Jira Request Type API](https://apis.io/apis/jira/jira-request-type-api/) — The Request Type API from Jira — 1 operation(s) for request type.
+- [Jira Agents API](https://apis.io/apis/jira/jira-agents-api/) — Use the APIs to invoke agents in bulk for multiple issues, and to list the agent sessions on issues. Bulk invocation responses report session-start…
+- [Jira Policies API](https://apis.io/apis/jira/jira-policies-api/) — This resource represents policies. Use it to get, create, update, and delete policies, to apply them to and remove them from projects, and to inspect the…
+- [Jira Issue Comments API](https://apis.io/apis/jira/jira-issue-comments-api/) — Manage comments on issues.
+- [Jira Issue Priorities API](https://apis.io/apis/jira/jira-issue-priorities-api/) — Retrieve issue priority levels.
+- [Jira Issue Search API](https://apis.io/apis/jira/jira-issue-search-api/) — Search for issues using JQL (Jira Query Language).
+- [Jira Issue Types API](https://apis.io/apis/jira/jira-issue-types-api/) — Retrieve and manage issue types for projects.
+- [Jira Issues API](https://apis.io/apis/jira/jira-issues-api/) — Create, read, update, delete, and transition Jira issues.
+- [Jira Knowledge Base API](https://apis.io/apis/jira/jira-knowledge-base-api/) — The Knowledge Base API from Jira, for knowledge base.
+- [Jira Projects API](https://apis.io/apis/jira/jira-projects-api/) — Manage Jira projects including metadata, roles, and components.
+- [Jira Request Type API](https://apis.io/apis/jira/jira-request-type-api/) — The Request Type API from Jira, for request type.
+- [Jira Rest API](https://apis.io/apis/jira/jira-rest-api/) — The Rest API from Jira, for rest.
 
 ### Published properties
 
@@ -239,12 +237,6 @@ Individual events and webhooks the provider emits.
 
 - [/webhook](https://apis.io/channels/jira/webhook/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/jira/](https://apis.io/graphqls/jira/jira-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -257,36 +249,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Jira Agentic Access](https://apis.io/agentic-access/jira/jira-agentic-access/)
 
-#### JSON Schema (46)
+#### JSON Schema (395)
 
 The data models the API reads and writes.
 
-- [AtlassianDocumentFormat](https://apis.io/schemas/jira/jira-cloud-platform-rest-atlassian-document-format/)
-- [Attachment](https://apis.io/schemas/jira/jira-cloud-platform-rest-attachment/)
-- [AvatarUrls](https://apis.io/schemas/jira/jira-cloud-platform-rest-avatar-urls/)
-- [ChangeHistory](https://apis.io/schemas/jira/jira-cloud-platform-rest-change-history/)
-- [ChangeItem](https://apis.io/schemas/jira/jira-cloud-platform-rest-change-item/)
-- [Changelog](https://apis.io/schemas/jira/jira-cloud-platform-rest-changelog/)
-- [Comment](https://apis.io/schemas/jira/jira-cloud-platform-rest-comment/)
-- [Component](https://apis.io/schemas/jira/jira-cloud-platform-rest-component/)
-- [CreatedIssue](https://apis.io/schemas/jira/jira-cloud-platform-rest-created-issue/)
-- [EntityProperty](https://apis.io/schemas/jira/jira-cloud-platform-rest-entity-property/)
-- [ErrorCollection](https://apis.io/schemas/jira/jira-cloud-platform-rest-error-collection/)
-- [FieldUpdateOperation](https://apis.io/schemas/jira/jira-cloud-platform-rest-field-update-operation/)
-- [IssueBean](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-bean/)
-- [IssueCreateRequest](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-create-request/)
-- [IssueFields](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-fields/)
-- [IssueLink](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-link/)
-- [IssueLinkType](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-link-type/)
-- [IssueRef](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-ref/)
-- [IssueTransitionRequest](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-transition-request/)
-- [IssueTypeDetails](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-type-details/)
-- [IssueTypeWithStatus](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-type-with-status/)
-- [IssueUpdateRequest](https://apis.io/schemas/jira/jira-cloud-platform-rest-issue-update-request/)
-- [PageBeanProject](https://apis.io/schemas/jira/jira-cloud-platform-rest-page-bean-project/)
-- [PageOfComments](https://apis.io/schemas/jira/jira-cloud-platform-rest-page-of-comments/)
-- [PageOfWorklogs](https://apis.io/schemas/jira/jira-cloud-platform-rest-page-of-worklogs/)
-- …and 21 more published on APIs.io
+- [ActorInputBean](https://apis.io/schemas/jira/jira-actor-input-bean/)
+- [ActorsMap](https://apis.io/schemas/jira/jira-actors-map/)
+- [AddAtlassianTeamRequest](https://apis.io/schemas/jira/jira-add-atlassian-team-request/)
+- [AddFieldBean](https://apis.io/schemas/jira/jira-add-field-bean/)
+- [AddGroupBean](https://apis.io/schemas/jira/jira-add-group-bean/)
+- [AddNotificationsDetails](https://apis.io/schemas/jira/jira-add-notifications-details/)
+- [AnnouncementBannerConfiguration](https://apis.io/schemas/jira/jira-announcement-banner-configuration/)
+- [AnnouncementBannerConfigurationUpdate](https://apis.io/schemas/jira/jira-announcement-banner-configuration-update/)
+- [ApplicationProperty](https://apis.io/schemas/jira/jira-application-property/)
+- [ApplicationRole](https://apis.io/schemas/jira/jira-application-role/)
+- [ApprovalDTO](https://apis.io/schemas/jira/jira-approval-dto/)
+- [AssociateSecuritySchemeWithProjectDetails](https://apis.io/schemas/jira/jira-associate-security-scheme-with-project-details/)
+- [Attachment](https://apis.io/schemas/jira/jira-attachment/)
+- [AttachmentArchiveImpl](https://apis.io/schemas/jira/jira-attachment-archive-impl/)
+- [AttachmentArchiveMetadataReadable](https://apis.io/schemas/jira/jira-attachment-archive-metadata-readable/)
+- [AttachmentMetadata](https://apis.io/schemas/jira/jira-attachment-metadata/)
+- [AttachmentSettings](https://apis.io/schemas/jira/jira-attachment-settings/)
+- [AuditRecords](https://apis.io/schemas/jira/jira-audit-records/)
+- [Avatar](https://apis.io/schemas/jira/jira-avatar/)
+- [Avatars](https://apis.io/schemas/jira/jira-avatars/)
+- [BulkCustomFieldOptionCreateRequest](https://apis.io/schemas/jira/jira-bulk-custom-field-option-create-request/)
+- [BulkCustomFieldOptionUpdateRequest](https://apis.io/schemas/jira/jira-bulk-custom-field-option-update-request/)
+- [BulkEditShareableEntityRequest](https://apis.io/schemas/jira/jira-bulk-edit-shareable-entity-request/)
+- [BulkFetchIssueRequestBean](https://apis.io/schemas/jira/jira-bulk-fetch-issue-request-bean/)
+- [BulkIssueIsWatching](https://apis.io/schemas/jira/jira-bulk-issue-is-watching/)
+- …and 370 more published on APIs.io
 
 #### JSON Structure (44)
 
@@ -386,7 +378,7 @@ Postman and Open Collection request collections.
 - [Jira Cloud Platform REST Issue Comments Issues API](https://apis.io/collections/jira/postman-jira-issues-api/)
 - [Jira Cloud Platform REST Issue Comments Projects API](https://apis.io/collections/jira/postman-jira-projects-api/)
 
-#### Overlays (126)
+#### Overlays (129)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
@@ -408,21 +400,22 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Jira Deployments Api Phrasing Overlay](https://apis.io/overlays/jira/jira-deployments-api-phrasing-overlay/)
 - [Jira Development Information Api Phrasing Overlay](https://apis.io/overlays/jira/jira-development-information-api-phrasing-overlay/)
 - [Jira Devops Components Api Phrasing Overlay](https://apis.io/overlays/jira/jira-devops-components-api-phrasing-overlay/)
+- [Jira Dynamic Modules Api Certification Overlay](https://apis.io/overlays/jira/jira-dynamic-modules-api-certification-overlay/)
 - [Jira Dynamic Modules Api Phrasing Overlay](https://apis.io/overlays/jira/jira-dynamic-modules-api-phrasing-overlay/)
 - [Jira Epic Api Phrasing Overlay](https://apis.io/overlays/jira/jira-epic-api-phrasing-overlay/)
 - [Jira Feature Flags Api Phrasing Overlay](https://apis.io/overlays/jira/jira-feature-flags-api-phrasing-overlay/)
 - [Jira Field Schemes Api Phrasing Overlay](https://apis.io/overlays/jira/jira-field-schemes-api-phrasing-overlay/)
+- [Jira Filter Sharing Api Certification Overlay](https://apis.io/overlays/jira/jira-filter-sharing-api-certification-overlay/)
 - [Jira Filter Sharing Api Phrasing Overlay](https://apis.io/overlays/jira/jira-filter-sharing-api-phrasing-overlay/)
-- [Jira Filters Api Phrasing Overlay](https://apis.io/overlays/jira/jira-filters-api-phrasing-overlay/)
-- [Jira Group And User Picker Api Phrasing Overlay](https://apis.io/overlays/jira/jira-group-and-user-picker-api-phrasing-overlay/)
-- …and 101 more published on APIs.io
+- …and 104 more published on APIs.io
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Jira — asyncapi rules](https://apis.io/rules/jira/jira-asyncapi-spectral-rules/)
 - [Jira — jsonschema rules](https://apis.io/rules/jira/jira-jsonschema-spectral-rules/)
+- [Jira API Rules](https://apis.io/rules/jira/jira-rules/)
 - [Jira API Rules](https://apis.io/rules/jira/jira-spectral-rules/)
 
 #### Security (4)
@@ -440,11 +433,12 @@ The permissions the API asks for.
 
 - [Jira Scopes](https://apis.io/scopes/jira/jira-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Jira Plans Pricing](https://apis.io/plans/jira/jira-plans-pricing/)
+- [Jira Price Estimates](https://apis.io/plans/jira/jira-price-estimates/)
 
 #### Rate limits (1)
 
@@ -480,18 +474,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 75.3** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 82.2** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.3 |
-| Contract quality | 68.5 |
+| Discoverability | 71.7 |
+| Contract quality | 74.6 |
 | Contract governance | 18.2 |
-| Operational transparency | 73.7 |
+| Operational transparency | 73.8 |
 | Developer ergonomics | 81.5 |
-| Access clarity | 63.2 |
+| Access clarity | 93.6 |
 
-**Agent readiness 65.7** — agent-ready (gated down from agent-native)
+**Agent readiness 66.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -504,18 +498,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | yes |
-| Delegated Identity | documented (partial credit) |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 43.1** — Horizontal (data, software, accessibility, platform)
 
